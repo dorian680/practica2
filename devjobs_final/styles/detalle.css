@@ -1,0 +1,40 @@
+/* detalle.css - Página de detalle de empleo */
+.detalle {
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.detalle h1 {
+    margin-bottom: 10px;
+}
+
+.detalle p {
+    margin-bottom: 20px;
+    color: #475569;
+}
+
+.detalle button {
+    padding: 10px 16px;
+    border: none;
+    background-color: #3B82F6;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.detalle section {
+    margin-bottom: 20px;
+}
+
+.detalle ul {
+    padding-left: 20px;
+}
+
+.detalle li {
+    margin-bottom: 8px;
+}
